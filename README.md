@@ -1,47 +1,32 @@
-# ⚡ DuniaOTP — Global Virtual Number & SMS Instant Gateway
+# DuniaOTP
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Uptime-99.9%25_Live-06b6d4?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Uptime">
-  <img src="https://img.shields.io/badge/Coverage-50%2B_Countries-3b82f6?style=for-the-badge" alt="Coverage">
-  <img src="https://img.shields.io/badge/Payment-QRIS_Instant-10b981?style=for-the-badge" alt="Payment">
-  <img src="https://img.shields.io/badge/Bot-Telegram_Automated_24%2F7-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  <a href="https://duniaotp-web.liteduck.workers.dev/"><img src="showcase-desktop-hero.png" alt="DuniaOTP"></a>
 </p>
 
----
+<p align="center"><b>Sewa nomor virtual untuk kode OTP. Pilih layanan, pilih negara, dapat nomor, terima kode.</b></p>
 
-## 🌐 Overview
+<p align="center"><a href="https://duniaotp-web.liteduck.workers.dev/"><b>Kunjungi Website</b></a></p>
 
-**DuniaOTP** adalah ekosistem layanan verifikasi nomor virtual global otomatis. Menyediakan akses nomor virtual luar negeri dan lokal secara instan untuk kebutuhan aktivasi SMS verifikasi (OTP) di berbagai platform digital terkemuka tanpa memerlukan kartu SIM fisik.
+## Fitur
 
----
+- **Banyak layanan** - WhatsApp, Telegram, TikTok, Google, Facebook, DANA, dan ratusan layanan lain.
+- **Banyak negara** - pilih negara sesuai kebutuhan, harga menyesuaikan.
+- **Harga per nomor mulai dari ratusan rupiah** - bayar per nomor, tanpa langganan.
+- **Topup QRIS** - isi saldo dengan scan kode QR.
+- **Akun Telegram siap pakai** - 181 negara, umur akun sampai 7 tahun, langsung login tanpa nomor dan tanpa kode OTP, mulai Rp8.000.
+- **Masuk dengan Telegram** - hubungkan akun Telegram ke website.
+- **Lacak pesanan** - riwayat order dan topup tercatat di akunmu.
 
-## ✨ Fitur Unggulan
+## Cara Pakai
 
-- ⚡ **SmartBuy Routing** — Rekomendasi otomatis pemilihan server negara dengan rasio keberhasilan SMS tertinggi dan harga terbaik.
-- 📱 **50+ Negara Tersedia** — Pilihan nomor dari Indonesia (+62), United States (+1), United Kingdom (+44), Malaysia (+60), Vietnam (+84), dan puluhan negara lainnya.
-- 🛡️ **100% Saldo Terlindungi (Auto-Refund)** — Jika nomor tidak menerima SMS OTP dalam batas waktu sewa, saldo otomatis kembali 100% ke akun pengguna tanpa potongan.
-- 💳 **Deposit Otomatis QRIS Dinamis** — Dukungan pembayaran instan via BCA, DANA, GoPay, OVO, ShopeePay, dan seluruh M-Banking dengan validasi background 2-5 detik.
-- 📋 **1-Tap Quick Copy** — Notifikasi kode OTP monospace dengan tombol sekali ketuk untuk menyalin ke clipboard.
+1. Daftar atau masuk, lalu topup saldo pakai QRIS.
+2. Pilih layanan dan negara.
+3. Salin nomornya, pakai untuk menerima kode OTP.
+4. Kode OTP masuk, selesai.
 
----
+## Tampilan
 
-## 🎯 Layanan yang Didukung
+![Tampilan desktop](showcase-desktop-katalog.png)
 
-- **Komunikasi**: WhatsApp, Telegram, Discord, Line, WeChat
-- **Productivity & Tech**: Google / Gmail, OpenAI / ChatGPT, Microsoft, GitHub
-- **E-Commerce & Social Media**: TikTok, Shopee, Instagram, Facebook, X (Twitter)
-- Dan puluhan aplikasi digital global lainnya.
-
----
-
-## 🔒 Privasi & Keamanan
-
-- **Zero Physical SIM**: Tidak memerlukan identitas KTP/SIM fisik pribadi.
-- **Enkripsi Sesi**: Transaksi diproses secara aman melalui protokol private gateway.
-- **Sistem Otomatis 24/7**: Beroperasi penuh tanpa intervensi manual.
-
----
-
-<p align="center">
-  <sub>© 2026 DuniaOTP Ecosystem. Seluruh hak cipta dilindungi.</sub>
-</p>
+![Tampilan HP](showcase-mobile-hero.png)
